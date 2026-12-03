@@ -33,6 +33,8 @@ Run the `bin/rails server` or `rails s` command, then in a browser connect to [l
 
 `bundle exec rspec <spec/**/*>`
 
+If vite_ruby autoBuild isn't working, some of the js-dependent feature specs will fail. You can run `bin/vite dev --mode=test` to get them to pass.
+
 ## Deploying 
 
 You can deploy from the command line:
