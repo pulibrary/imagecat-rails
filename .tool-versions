@@ -1,4 +1,4 @@
-ruby 4.0.10
+ruby 4.0.7
 awscli 2.42.5
-yarn 1.22.22 # datasource=npm depName=yarn versioning=npm
+pnpm 12.22.0 # datasource=npm depName=pnpm versioning=npm
 nodejs 26.14.0

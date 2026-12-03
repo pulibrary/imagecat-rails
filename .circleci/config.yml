@@ -37,16 +37,16 @@ commands:
             - vendor/bundle
 
       - restore_cache:
-          name: Restore Yarn Package Cache
-          key: &yarn_key rails_template-yarn-cimg-{{ checksum "yarn.lock" }}
+          name: Restore pnpm Package Store
+          key: imagecat-pnpm-{{ checksum "pnpm-lock.yaml" }}
       - run:
-          name: Install NPM Dependencies via Yarn
-          command: yarn install --frozen-lockfile --ignore-scripts
+          name: Install NPM Dependencies via pnpm
+          command: pnpm install --frozen-lockfile --ignore-scripts
       - save_cache:
-          name: Save Yarn Package Cache
-          key: *yarn_key
+          name: Save pnpm Package Store
+          key: imagecat-pnpm-{{ checksum "pnpm-lock.yaml" }}
           paths:
-            - ~/.cache/yarn
+            - ~/.local/share/pnpm/store
 orbs:
   browser-tools: circleci/browser-tools@2.4.3
   coveralls: coveralls/coveralls@1.0.7
@@ -63,7 +63,7 @@ jobs:
       - checkout
       - run: sudo apt update && sudo apt install postgresql-client libmsgpack-dev
       - node/install:
-          install-yarn: true
+          install-pnpm: true
           node-version: '26.14.0'
       - install_dependencies
       - persist_to_workspace:
