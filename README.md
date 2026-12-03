@@ -15,7 +15,7 @@ Records are arranged alphabetically with authors, titles, and subjects interfile
 
 This project uses [asdf](https://asdf-vm.com/) (see .tool-versions for the current ruby version)
 
-`bundle install` will install the dependencies for this project. Use `bundle install` also when updating ruby gems for this project.
+`bundle install` will install the dependencies for this project. Use `bundle install` also when updating ruby gems for this project. Use `pnpm install` to install JavaScript dependencies.
 
 ## Database Setup
 
