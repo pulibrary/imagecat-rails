@@ -50,7 +50,7 @@ commands:
 orbs:
   browser-tools: circleci/browser-tools@2.4.3
   coveralls: coveralls/coveralls@1.0.7
-  node: circleci/node@7.2.1
+  node: circleci/node@7.3.0
 jobs:
   build:
     working_directory: ~/rails_template
