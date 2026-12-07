@@ -96,8 +96,9 @@ jobs:
       - browser-tools/install_chrome
       - browser-tools/install_chromedriver
       - node/install:
-          install-yarn: true
           node-version: '26.14.0'
+          install-pnpm: true
+          pnpm-version: '12.26.0'
       - run:
           name: Wait for PostgreSQL
           command: dockerize -wait tcp://localhost:5432 -timeout 1m
