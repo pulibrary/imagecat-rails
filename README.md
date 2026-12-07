@@ -15,7 +15,7 @@ Records are arranged alphabetically with authors, titles, and subjects interfile
 
 This project uses [asdf](https://asdf-vm.com/) (see .tool-versions for the current ruby version)
 
-`bundle install` will install the dependencies for this project. Use `bundle install` also when updating ruby gems for this project.
+`bundle install` will install the dependencies for this project. Use `bundle install` also when updating ruby gems for this project. Use `pnpm install` to install JavaScript dependencies.
 
 ## Database Setup
 
@@ -32,6 +32,8 @@ Run the `bin/rails server` or `rails s` command, then in a browser connect to [l
 ## How to run the test suite
 
 `bundle exec rspec <spec/**/*>`
+
+If vite_ruby autoBuild isn't working, some of the js-dependent feature specs will fail. You can run `bin/vite dev --mode=test` to get them to pass.
 
 ## Deploying 
 
