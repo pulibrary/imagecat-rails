@@ -32,11 +32,13 @@ FROM prebuild as node
 # Install JavaScript dependencies
 # renovate: datasource=node-version depName=node
 ARG NODE_VERSION=26.14.0
+# renovate: datasource=npm depName=pnpm versioning=npm
+ARG PNPM_VERSION=12.26.0
 
 ENV PATH=/usr/local/node/bin:$PATH
 RUN curl -sL https://github.com/nodenv/node-build/archive/master.tar.gz | tar xz -C /tmp/ && \
     /tmp/node-build-master/bin/node-build "${NODE_VERSION}" /usr/local/node && \
-    npm install -g yarn@$YARN_VERSION && \
+    npm install -g pnpm@$PNPM_VERSION && \
     rm -rf /tmp/node-build-master
 
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
