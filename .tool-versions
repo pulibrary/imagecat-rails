@@ -1,4 +1,4 @@
 ruby 4.0.10
 awscli 2.43.3
-pnpm 12.26.0 # datasource=npm depName=pnpm versioning=npm
+pnpm 12.27.0 # datasource=npm depName=pnpm versioning=npm
 nodejs 26.14.0
