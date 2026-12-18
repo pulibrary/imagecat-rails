@@ -31,7 +31,7 @@ FROM prebuild as node
 
 # Install JavaScript dependencies
 # renovate: datasource=node-version depName=node
-ARG NODE_VERSION=26.15.0
+ARG NODE_VERSION=26.15.1
 # renovate: datasource=npm depName=pnpm versioning=npm
 ARG PNPM_VERSION=12.29.0
 
